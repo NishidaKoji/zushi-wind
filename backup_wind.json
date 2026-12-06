@@ -3,10 +3,10 @@
   "kind": "measured_other_station",
   "station": "辻堂",
   "station_id": "46141",
-  "observed_at": "2026-12-07T00:00:00+09:00",
-  "ts": 1796569200,
-  "speed": 3.8,
-  "direction": "北",
+  "observed_at": "2026-12-07T00:10:00+09:00",
+  "ts": 1796569800,
+  "speed": 2.9,
+  "direction": "北北西",
   "period": "10分平均",
   "url": "https://www.jma.go.jp/bosai/amedas/"
 }
