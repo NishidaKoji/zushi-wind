@@ -2,10 +2,10 @@
   "source": "Open-Meteo（逗子周辺）",
   "kind": "model_estimate",
   "station": "逗子マリーナ周辺（予測モデル）",
-  "observed_at": "2026-12-11T12:00:00+09:00",
-  "ts": 1796958000,
-  "speed": 1.7,
-  "direction": "北東",
+  "observed_at": "2026-12-11T12:15:00+09:00",
+  "ts": 1796958900,
+  "speed": 1.5,
+  "direction": "東北東",
   "period": "モデル推定",
   "url": "https://open-meteo.com/"
 }
