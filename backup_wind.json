@@ -1,12 +1,11 @@
 {
-  "source": "気象庁アメダス（辻堂）",
-  "kind": "measured_other_station",
-  "station": "辻堂",
-  "station_id": "46141",
-  "observed_at": "2026-12-11T10:20:00+09:00",
-  "ts": 1796952000,
-  "speed": 1.9,
-  "direction": "北北東",
-  "period": "10分平均",
-  "url": "https://www.jma.go.jp/bosai/amedas/"
+  "source": "Open-Meteo（逗子周辺）",
+  "kind": "model_estimate",
+  "station": "逗子マリーナ周辺（予測モデル）",
+  "observed_at": "2026-12-11T10:45:00+09:00",
+  "ts": 1796953500,
+  "speed": 2.3,
+  "direction": "北東",
+  "period": "モデル推定",
+  "url": "https://open-meteo.com/"
 }
